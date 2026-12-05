@@ -1,21 +1,61 @@
-# 💫 About Me:
-Hi, I’m Mohammed Shahid K👋<br>I’m an Integrated M.Tech Computer Science student specializing in Data Science at Vellore Institute of Technology, passionate about building intelligent, scalable, and user-centric applications.<br><br>I work across the full stack, developing responsive frontend experiences, robust backend systems, and AI-powered solutions. My technical skills include MERN Stack development, Java, Python, React.js, Node.js, MongoDB, Firebase, and AI integrations using LangChain and OpenAI APIs.<br><br>I’ve built projects involving AI resume platforms, chatbots, automation systems, and data-driven web applications through internships, academic work, and personal experimentation. My interests span Artificial Intelligence, Web Development, Automation Systems, Data Science, and Cybersecurity.<br><br>I enjoy transforming ideas into real-world products, exploring emerging technologies, and continuously learning through hands-on development and innovation 🚀<br>
+<div align="center">
 
+[**REPOSITORIES**](https://github.com/mdshahid286?tab=repositories) &nbsp; · &nbsp; [**PROJECTS**](#featured-projects) &nbsp; · &nbsp; [**STATS**](#github-at-a-glance) &nbsp; · &nbsp; [**CONNECT**](#connect)
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammed-shahid-kms) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohammedshahid.k2023@vitstudent.ac.in) 
+<img src="assets/hero.jpg" width="100%" alt="Hi, I'm Shahid — software engineering, AI/ML and data science. Build, learn, experiment, deploy." />
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=flat&logo=r&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=flat&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=flat&logo=nodemon&logoColor=%BBDEAD) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=flat&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=flat&logo=redux&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=flat&logo=streamlit&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat&logo=firebase&logoColor=ffcd34) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=mdshahid286&theme=vision-friendly-dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=mdshahid286&theme=vision-friendly-dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mdshahid286&theme=vision-friendly-dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+# Mohammed Shahid K
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=mdshahid286&limit=5&theme=radical&combine_all_yearly_contributions=true)
+**Computer Science & Data Science · Full-stack development · AI/ML**
 
----
-[![](https://komarev.com/ghpvc/?username=mdshahid286&icon=0&color=0)](https://visitcount.itsvg.in)
+Integrated M.Tech student exploring intelligent systems, data-driven applications and full-stack engineering. I enjoy building useful products at the intersection of software, AI and data.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
+
+## GitHub at a Glance
+
+<div align="center">
+  <a href="https://github.com/mdshahid286"><img src="assets/overview.svg" width="100%" alt="Public repositories, commits, pull requests, issues, stars received and followers" /></a>
+  <a href="https://github.com/mdshahid286"><img src="assets/activity.svg" width="100%" alt="Contribution heatmap and current and longest contribution streaks" /></a>
+  <img src="assets/analytics.svg" width="100%" alt="Language breakdown, profile repository traffic, forks, reviews, following and repositories created" />
+</div>
+
+<sub>Metrics refresh daily through GitHub Actions once enabled. Contribution metrics cover the past year. Language usage is measured by source bytes in public owned non-fork repositories. A dash means data has not been collected or is unavailable.</sub>
+
+## Featured Projects
+
+<div align="center">
+  <img src="assets/projects-heading.svg" width="100%" alt="Selected work — six projects" />
+  <a href="https://github.com/mdshahid286/SkillFlux"><img src="assets/skillflux.svg" width="32%" alt="SkillFlux: career development platform" /></a>
+  <a href="https://github.com/mdshahid286/Pharma-analysis-and-recommendation"><img src="assets/pharma.svg" width="32%" alt="PharmaIntelliX: pharmaceutical data analysis" /></a>
+  <a href="https://github.com/mdshahid286/Course-craft"><img src="assets/course.svg" width="32%" alt="Course-craft: course creation and learning tools" /></a>
+  <a href="https://github.com/mdshahid286/Smart-fridge-management"><img src="assets/fridge.svg" width="32%" alt="Smart Fridge: intelligent fridge management" /></a>
+  <a href="https://github.com/mdshahid286/Shafra"><img src="assets/shafra.svg" width="32%" alt="Shafra: React and Firebase habit tracking application" /></a>
+  <a href="https://github.com/mdshahid286/DNAX"><img src="assets/dnax.svg" width="32%" alt="DNAX: Python project" /></a>
+
+  [Explore all repositories →](https://github.com/mdshahid286?tab=repositories)
+</div>
+
+## Tech Stack & Tools
+
+<img src="assets/stack.svg" width="100%" alt="Python, Java, JavaScript, React, Node.js, MongoDB, Firebase, LangChain, OpenAI API, Git and GitHub" />
+
+## Highlights & Milestones
+
+<img src="assets/highlights.svg" width="100%" alt="Contributions, active days, longest streak and public repository count" />
+
+## Current Focus
+
+- Building practical full-stack and AI-powered applications.
+- Exploring machine learning, data science and system design.
+- Learning through hands-on experiments and continuous development.
+
+## Connect
+
+<div align="center">
+
+[**GitHub**](https://github.com/mdshahid286) &nbsp; · &nbsp; [**Explore my work**](https://github.com/mdshahid286?tab=repositories)
+
+<img src="assets/footer.svg" width="100%" alt="Build thoughtfully. Engineer intelligently. Turn ideas into useful systems." />
+
+</div>
